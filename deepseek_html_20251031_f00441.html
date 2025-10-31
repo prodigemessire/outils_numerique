@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ressources et Outils Numériques</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #34495e;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .category {
+            background-color: white;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .category:hover {
+            transform: translateY(-5px);
+        }
+        
+        .category-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--light-color);
+        }
+        
+        .category-icon {
+            font-size: 1.8rem;
+            margin-right: 0.8rem;
+        }
+        
+        .category-title h2 {
+            color: var(--secondary-color);
+            font-size: 1.8rem;
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .tool-card {
+            background-color: var(--light-color);
+            border-radius: 8px;
+            padding: 1.2rem;
+            transition: all 0.3s ease;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .tool-card:hover {
+            background-color: #d6eaf8;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tool-name {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+        }
+        
+        .tool-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+        
+        .tool-link:hover {
+            text-decoration: underline;
+        }
+        
+        .tool-description {
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            right: 0;
+            background-color: var(--dark-color);
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            z-index: 10;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s;
+            font-size: 0.9rem;
+        }
+        
+        .tool-card:hover .tool-description {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .category-title h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ressources et Outils Numériques</h1>
+        <p>Une collection organisée d'outils et ressources numériques pour la création, la productivité, l'apprentissage et plus encore</p>
+    </header>
+    
+    <div class="container">
+        <!-- Section CRÉATION GRAPHIQUE & MULTIMÉDIA -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">🎨</span>
+                <h2>CRÉATION GRAPHIQUE & MULTIMÉDIA</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Création d'image et logotype par IA</div>
+                    <div class="tool-links">
+                        <a href="https://ideogram.ai" class="tool-link" target="_blank">Ideogram.ai</a><br>
+                        <a href="https://www.midjourney.com" class="tool-link" target="_blank">Midjourney</a><br>
+                        <a href="https://leonardo.ai" class="tool-link" target="_blank">Leonardo.Ai</a>
+                    </div>
+                    <div class="tool-description">
+                        Outils utilisant l'intelligence artificielle pour générer des images et logos à partir de descriptions textuelles.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Design graphique</div>
+                    <div class="tool-links">
+                        <a href="https://www.freepik.com" class="tool-link" target="_blank">Freepik</a><br>
+                        <a href="https://www.canva.com" class="tool-link" target="_blank">Canva</a><br>
+                        <a href="https://pixabay.com" class="tool-link" target="_blank">Pixabay</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateformes offrant des ressources graphiques, modèles et outils de création pour le design.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Création de logo</div>
+                    <div class="tool-links">
+                        <a href="https://looka.com" class="tool-link" target="_blank">Looka</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil utilisant l'IA pour créer des logos et une identité visuelle professionnelle.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Éditeur d'images</div>
+                    <div class="tool-links">
+                        <a href="https://www.iloveimg.com" class="tool-link" target="_blank">iLoveIMG</a><br>
+                        <a href="https://gencolor.ai" class="tool-link" target="_blank">GenColor AI</a>
+                    </div>
+                    <div class="tool-description">
+                        Outils en ligne pour éditer, convertir et transformer des images facilement.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Présentation animée par illustration</div>
+                    <div class="tool-links">
+                        <a href="https://www.powtoon.com" class="tool-link" target="_blank">Powtoon</a><br>
+                        <a href="https://www.videoscribe.co" class="tool-link" target="_blank">VideoScribe</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateformes pour créer des présentations animées et des vidéos explicatives facilement.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section PRODUCTIVITÉ & OUTILS PROFESSIONNELS -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">📊</span>
+                <h2>PRODUCTIVITÉ & OUTILS PROFESSIONNELS</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Éditeur de fichiers PDF</div>
+                    <div class="tool-links">
+                        <a href="https://tools.pdf24.org/fr/" class="tool-link" target="_blank">PDF24</a><br>
+                        <a href="https://lightpdf.com/fr/" class="tool-link" target="_blank">LightPDF</a><br>
+                        <a href="https://www.ilovepdf.com/fr" class="tool-link" target="_blank">iLovePDF</a>
+                    </div>
+                    <div class="tool-description">
+                        Outils complets pour éditer, convertir, fusionner et manipuler des fichiers PDF.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Édition de fichiers numériques</div>
+                    <div class="tool-links">
+                        <a href="https://tinywow.com" class="tool-link" target="_blank">TinyWow</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme offrant de multiples outils pour modifier, convertir et réparer divers fichiers.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Écrire des textes professionnels</div>
+                    <div class="tool-links">
+                        <a href="https://prowritingaid.com" class="tool-link" target="_blank">ProWritingAid</a>
+                    </div>
+                    <div class="tool-description">
+                        Assistant d'écriture intelligent pour améliorer la qualité et la clarté des textes.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Outils de calcul avec IA</div>
+                    <div class="tool-links">
+                        <a href="https://rows.com" class="tool-link" target="_blank">Rows</a>
+                    </div>
+                    <div class="tool-description">
+                        Tableur intelligent connecté au web utilisant l'IA pour automatiser des tâches complexes.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section AUDIO-VIDÉO & MULTIMÉDIA -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">🎬</span>
+                <h2>AUDIO-VIDÉO & MULTIMÉDIA</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Communication en entreprise</div>
+                    <div class="tool-links">
+                        <a href="https://slack.com" class="tool-link" target="_blank">Slack</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme de communication collaborative pour les équipes professionnelles.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Création et édition de vidéos par IA</div>
+                    <div class="tool-links">
+                        <a href="https://www.vidnoz.com" class="tool-link" target="_blank">Vidnoz</a><br>
+                        <a href="https://www.opus.pro" class="tool-link" target="_blank">OpusClip</a>
+                    </div>
+                    <div class="tool-description">
+                        Outils utilisant l'IA pour créer et éditer des vidéos facilement.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Créer des vidéos explicatives à partir de PDF</div>
+                    <div class="tool-links">
+                        <a href="https://notebooklm.google.com" class="tool-link" target="_blank">NotebookLM</a>
+                    </div>
+                    <div class="tool-description">
+                        Transforme des documents en vidéos ou audios explicatifs.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Création de musique et son par IA</div>
+                    <div class="tool-links">
+                        <a href="https://makebestmusic.com" class="tool-link" target="_blank">MakeBestMusic</a><br>
+                        <a href="https://suno.com" class="tool-link" target="_blank">Suno</a><br>
+                        <a href="https://musicgpt.com" class="tool-link" target="_blank">MusicGPT</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateformes utilisant l'IA pour générer de la musique et des sons personnalisés.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Édition vidéo par l'IA</div>
+                    <div class="tool-links">
+                        <a href="https://wavel.ai" class="tool-link" target="_blank">Wavel.ai</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil d'édition vidéo assisté par intelligence artificielle.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section ENTREPRENEURIAT & BUSINESS -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">🚀</span>
+                <h2>ENTREPRENEURIAT & BUSINESS</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Le Business en ligne</div>
+                    <div class="tool-links">
+                        <a href="https://www.udemy.com" class="tool-link" target="_blank">Udemy</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme de cours en ligne pour apprendre et enseigner diverses compétences.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Idée de business</div>
+                    <div class="tool-links">
+                        <a href="https://www.printful.com" class="tool-link" target="_blank">Printful</a>
+                    </div>
+                    <div class="tool-description">
+                        Service d'impression à la demande pour créer et vendre des produits personnalisés.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Gestion des liens de réseaux sociaux</div>
+                    <div class="tool-links">
+                        <a href="https://linktr.ee" class="tool-link" target="_blank">Linktree</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil pour centraliser tous vos liens sociaux en une seule page.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Outils Marketing</div>
+                    <div class="tool-links">
+                        <a href="https://pacdora.com" class="tool-link" target="_blank">Pacdora</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme pour créer des modèles 3D d'emballages personnalisés.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Convertisseurs en toutes extensions</div>
+                    <div class="tool-links">
+                        <a href="https://convertio.co" class="tool-link" target="_blank">Convertio</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil en ligne pour convertir des fichiers entre différents formats.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section OUTILS TECHNIQUES & SPÉCIALISÉS -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">🔧</span>
+                <h2>OUTILS TECHNIQUES & SPÉCIALISÉS</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Automatisation sur réseaux sociaux</div>
+                    <div class="tool-links">
+                        <a href="https://www.bardeen.ai" class="tool-link" target="_blank">Bardeen</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme d'automatisation pour les tâches répétitives sur le web.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Interconnexion et automatisation</div>
+                    <div class="tool-links">
+                        <a href="https://n8n.io" class="tool-link" target="_blank">n8n</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil pour connecter et automatiser différentes applications et services.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">AI pour les chercheurs</div>
+                    <div class="tool-links">
+                        <a href="https://www.perplexity.ai" class="tool-link" target="_blank">Perplexity</a>
+                    </div>
+                    <div class="tool-description">
+                        Moteur de recherche conversationnel fournissant des réponses détaillées avec sources.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Premier moteur de recherche IA</div>
+                    <div class="tool-links">
+                        <a href="https://atlas.chatgpt.com" class="tool-link" target="_blank">ChatGPT Atlas</a>
+                    </div>
+                    <div class="tool-description">
+                        Assistant IA capable d'analyser et de répondre à des questions sur des documents.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Transformer un texte en figure</div>
+                    <div class="tool-links">
+                        <a href="https://napkin.ai" class="tool-link" target="_blank">Napkin AI</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil pour visualiser des idées complexes sous forme d'images simples.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Poser des questions à un PDF</div>
+                    <div class="tool-links">
+                        <a href="https://pdfgpt.io" class="tool-link" target="_blank">PDF GPT</a>
+                    </div>
+                    <div class="tool-description">
+                        Interface permettant d'interroger des documents PDF via l'IA.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section RESSOURCES & BIBLIOTHÈQUES -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">📚</span>
+                <h2>RESSOURCES & BIBLIOTHÈQUES</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Bibliothèque en ligne</div>
+                    <div class="tool-links">
+                        <a href="https://archive.org" class="tool-link" target="_blank">Archive.org</a><br>
+                        <a href="https://z-lib.io" class="tool-link" target="_blank">Z-Library</a>
+                    </div>
+                    <div class="tool-description">
+                        Vastes bibliothèques numériques offrant un accès à des millions de ressources.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Télévision sur internet</div>
+                    <div class="tool-links">
+                        <a href="https://tv.garden" class="tool-link" target="_blank">TV.Garden</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme permettant de regarder des chaînes de télévision du monde entier.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Biologie humaine</div>
+                    <div class="tool-links">
+                        <a href="https://www.biodigital.com" class="tool-link" target="_blank">Human Biodigital</a>
+                    </div>
+                    <div class="tool-description">
+                        Atlas interactif 3D du corps humain pour l'étude de l'anatomie.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Créer des CV gratuitement</div>
+                    <div class="tool-links">
+                        <a href="https://www.cvdesignr.com/fr" class="tool-link" target="_blank">CVDesignR</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil en ligne pour créer des CV professionnels et attrayants.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Préparer un entretien d'embauche avec l'IA</div>
+                    <div class="tool-links">
+                        <a href="https://talktune.ai" class="tool-link" target="_blank">TalkTune</a>
+                    </div>
+                    <div class="tool-description">
+                        Assistant IA pour s'entraîner aux entretiens d'embauche.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Gestion des petites entreprises</div>
+                    <div class="tool-links">
+                        <a href="https://www.ionos.fr" class="tool-link" target="_blank">IONOS</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme offrant des services complets pour créer et gérer une présence en ligne.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Booster votre carrière</div>
+                    <div class="tool-links">
+                        <a href="https://boostmyjob.com" class="tool-link" target="_blank">Boost My Job</a>
+                    </div>
+                    <div class="tool-description">
+                        Service d'aide à la recherche d'emploi avec candidatures personnalisées.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section OPTIMISATION SYSTÈME -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">⚙️</span>
+                <h2>OPTIMISATION SYSTÈME</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Installation des logiciels</div>
+                    <div class="tool-links">
+                        <a href="https://ninite.com" class="tool-link" target="_blank">Ninite</a>
+                    </div>
+                    <div class="tool-description">
+                        Outil pour installer ou mettre à jour plusieurs applications en une seule fois.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Sports</div>
+                    <div class="tool-links">
+                        <a href="https://darebee.com" class="tool-link" target="_blank">Darebee</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme offrant des ressources gratuites pour l'entraînement sportif et la santé.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section DÉVELOPPEMENT WEB & DIGITAL -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">💻</span>
+                <h2>DÉVELOPPEMENT WEB & DIGITAL</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Création de site web et application APK par IA</div>
+                    <div class="tool-links">
+                        <a href="https://natively.dev" class="tool-link" target="_blank">Natively</a><br>
+                        <a href="https://emergent.sh" class="tool-link" target="_blank">Emergent</a><br>
+                        <a href="https://durable.co" class="tool-link" target="_blank">Durable</a><br>
+                        <a href="https://bolt.new" class="tool-link" target="_blank">Bolt.new</a><br>
+                        <a href="https://www.goodbarber.com" class="tool-link" target="_blank">GoodBarber</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateformes utilisant l'IA pour faciliter la création de sites web et d'applications.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Création de site web par glisser-déposer</div>
+                    <div class="tool-links">
+                        <a href="https://webflow.com" class="tool-link" target="_blank">Webflow</a><br>
+                        <a href="https://www.wix.com" class="tool-link" target="_blank">Wix</a>
+                    </div>
+                    <div class="tool-description">
+                        Constructeurs de sites web visuels permettant de créer sans codage.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Création de site web pour entreprise</div>
+                    <div class="tool-links">
+                        <a href="https://10web.io" class="tool-link" target="_blank">10Web</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme tout-en-un pour créer et gérer des sites web d'entreprise.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section APPRENTISSAGE & FORMATION -->
+        <section class="category">
+            <div class="category-title">
+                <span class="category-icon">🎓</span>
+                <h2>APPRENTISSAGE & FORMATION</h2>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-name">Informatique et codage</div>
+                    <div class="tool-links">
+                        <a href="https://www.geeksforgeeks.org" class="tool-link" target="_blank">GeeksforGeeks</a>
+                    </div>
+                    <div class="tool-description">
+                        Ressource complète pour apprendre la programmation et l'informatique.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Formation gratuite en ligne certifiante</div>
+                    <div class="tool-links">
+                        <a href="https://academy.hubspot.com" class="tool-link" target="_blank">HubSpot Academy</a>
+                    </div>
+                    <div class="tool-description">
+                        Plateforme offrant des cours gratuits en marketing, vente et service client.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Apprendre les finances</div>
+                    <div class="tool-links">
+                        <a href="https://www.lafinancepourtous.com" class="tool-link" target="_blank">La Finance Pour Tous</a>
+                    </div>
+                    <div class="tool-description">
+                        Site pédagogique expliquant l'argent et la finance en langage simple.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Expériences scientifiques</div>
+                    <div class="tool-links">
+                        <a href="https://phet.colorado.edu/fr/" class="tool-link" target="_blank">PhET</a>
+                    </div>
+                    <div class="tool-description">
+                        Simulations interactives pour apprendre les sciences de manière ludique.
+                    </div>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-name">Cours du primaire au lycée</div>
+                    <div class="tool-links">
+                        <a href="https://labolycee.org" class="tool-link" target="_blank">Labolycée</a><br>
+                        <a href="https://www.melchior.fr" class="tool-link" target="_blank">Melchior</a><br>
+                        <a href="https://geoconfluences.ens-lyon.fr" class="tool-link" target="_blank">Géoconfluences</a><br>
+                        <a href="https://philopsis.fr" class="tool-link" target="_blank">Philopsis</a><br>
+                        <a href="https://planet-vie.ens.fr" class="tool-link" target="_blank">Planet-Vie</a><br>
+                        <a href="https://www.bbc.co.uk/learningenglish" class="tool-link" target="_blank">BBC Learning English</a><br>
+                        <a href="https://www.engvid.com" class="tool-link" target="_blank">engVid</a><br>
+                        <a href="https://www.khanacademy.org/science" class="tool-link" target="_blank">Khan Academy Science</a><br>
+                        <a href="https://www.lumni.fr" class="tool-link" target="_blank">Lumni</a><br>
+                        <a href="https://www.etudes-litteraires.com" class="tool-link" target="_blank">Études littéraires</a><br>
+                        <a href="https://toeic.lingoland.com" class="tool-link" target="_blank">LingoLand TOEIC</a><br>
+                        <a href="https://toeictestpro.com" class="tool-link" target="_blank">TOEIC Test Pro</a>
+                    </div>
+                    <div class="tool-description">
+                        Ressources éducatives complètes pour tous les niveaux et matières.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Ressources et Outils Numériques - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
